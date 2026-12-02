@@ -16,7 +16,7 @@ This directory contains miscellaneous configs.
 
 ## guide to setup a new device
 
-1. install arc
+1. install dia
 2. install brew via terminal
 3. install software
 
